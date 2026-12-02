@@ -1,0 +1,37 @@
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 100%;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    min-height: 100vh;
+    padding: 45px 20px;
+    background: radial-gradient(circle at 10% 15%, #29205a 0%, transparent 35%), radial-gradient(circle at 90% 85%, #123c5c 0%, transparent 35%), var(--bg);
+    color: var(--white);
+    font-family: Arial, sans-serif;
+}
+
+.row {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+
+    &:visited {
+        color: inherit;
+    }
+}
+
+li {
+    list-style-type: none;
+
+}
