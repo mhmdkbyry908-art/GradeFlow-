@@ -6,13 +6,14 @@ A modern and user-friendly student grade management system built with HTML, CSS,
 
 [View GradeFlow Online](https://mhmdkbyry908-art.github.io/GradeFlow-/)
 
+
 ## 📸 Screenshots
 
-### Preview 1
-![GradeFlow Screenshot 1](1.png)
+<p align="center">
+  <img src="1.png" width="48%" alt="GradeFlow Screenshot 1">
+  <img src="2.png" width="48%" alt="GradeFlow Screenshot 2">
+</p>
 
-### Preview 2
-![GradeFlow Screenshot 2](2.png)
 
 ## ✨ Features
 
