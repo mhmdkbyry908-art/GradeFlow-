@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GradeFlow | Student Manager</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="src/assets/css/master.css">
+    <link rel="stylesheet" href="src/assets/css/public.css">
+</head>
+
+<body>
+    <div id="result">
+        <h3 id="resultTitle">Statistics Result</h3>
+        <p id="resultText">Your result will appear here.</p>
+    </div>
+    <div class="container">
+
+        <header>
+            <h1>Grade<span>Flow.</span></h1>
+            <p>Student Score Management System</p>
+        </header>
+
+        <main>
+
+            <section class="card form-card">
+
+                <h2 class="card-title">
+                    Add <span>Student</span>
+                </h2>
+
+                <div class="field">
+                    <label for="name">FULL NAME</label>
+                    <input type="text" id="name" placeholder="Enter student name" autocomplete="off">
+                </div>
+
+                <div class="field">
+                    <label for="score">SCORE</label>
+                    <input type="text" id="score" placeholder="0 - 20" inputmode="decimal" autocomplete="off">
+                    <p class="hint">Allowed range: 0 to 20</p>
+                </div>
+
+                <p class="message" id="message"></p>
+
+                <button class="primary-btn" id="addBtn">
+                    ADD STUDENT +
+                </button>
+
+            </section>
+
+            <section class="card right-card">
+
+                <div class="list-header">
+                    <h2 class="card-title">
+                        Student <span>List</span>
+                    </h2>
+
+                    <span class="count" id="count">0 Students</span>
+                </div>
+
+                <ul id="list"></ul>
+
+                <div class="statistics">
+                    <button class="stat-btn">MIN SCORE</button>
+                    <button class="stat-btn">MAX SCORE</button>
+                    <button class="stat-btn">AVERAGE</button>
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <footer class="main-footer">
+
+            <div class="footer-top">
+
+                <div class="footer-profile">
+
+                    <img src="src/img/footer img/IMG-20260611-WA0000.jpg" alt="Mohammad Kabiri">
+
+                    <div class="footer-info">
+                        <h3>Mohammad Kabiri</h3>
+                        <span>FRONT-END DEVELOPER</span>
+                        <p>Designed & Developed by</p>
+                    </div>
+
+                </div>
+
+                <div class="footer-brand">
+                    <h2>Grade<span>Flow.</span></h2>
+                    <p>Student Management System</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>GradeFlow © 2026 | Educational Project</p>
+
+                <div class="footer-social">
+
+                    <a href="https://github.com/mhmdkbyry908-art" target="_blank" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="https://instagram.com/mohammadkabiri_web" target="_blank" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/mohammad-kabiri-9875b441/" target="_blank"
+                        aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="mailto:YOUR_EMAIL@gmail.com" aria-label="Email">
+                        <i class="fa-regular fa-envelope"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </footer>
+
+    </div>
+</body>
+<script src="src/assets/js/script.js">
+</script>
+
+</html>
