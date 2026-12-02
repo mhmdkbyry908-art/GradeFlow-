@@ -1,25 +1,54 @@
 # GradeFlow
 
-A simple student grade management system built with HTML, CSS, and JavaScript.
+A modern and user-friendly student grade management system built with HTML, CSS, and JavaScript.
 
-## About
-GradeFlow is an educational project designed to help manage and calculate student grades through a simple and user-friendly interface.
+## 🌐 Live Demo
 
-## Features
+[View GradeFlow Online](https://mhmdkbyry908-art.github.io/GradeFlow-/)
+
+## 📸 Screenshots
+
+### Preview 1
+![GradeFlow Screenshot 1](1.png)
+
+### Preview 2
+![GradeFlow Screenshot 2](2.png)
+
+## ✨ Features
+
 - Student grade management
 - Grade calculation
-- Simple and clean user interface
-- Responsive design
+- Clean and modern user interface
+- Easy-to-use design
+- Responsive layout
 
-## Technologies
+## 🛠️ Technologies
+
 - HTML5
 - CSS3
 - JavaScript
 
-## Disclaimer
-This project is created for educational purposes.
+## 📂 Project Structure
 
-## Author
+```text
+GradeFlow/
+│
+├── src/
+├── 1.png
+├── 2.png
+├── index.html
+└── README.md
+```
+
+## 👨‍💻 Author
+
 **Mohammad Kabiri**
 
-[GitHub](https://github.com/mhmdkbyry908-art)
+- GitHub: [@mhmdkbyry908-art](https://github.com/mhmdkbyry908-art)
+- Instagram: [@Mohammadkabiri_web](https://www.instagram.com/Mohammadkabiri_web/)
+- LinkedIn: [Mohammad Kabiri](https://www.linkedin.com/in/mohammad-kabiri-9875b441/)
+- Email: [mhmdkbyry908@gmail.com](mailto:mhmdkbyry908@gmail.com)
+
+---
+
+*GradeFlow is an educational project created for learning and practicing front-end development.*
